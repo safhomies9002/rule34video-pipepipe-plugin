@@ -1,0 +1,15 @@
+{
+  "pluginId": "io.github.rule34video",
+  "name": "Rule34Video",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apiVersion": "1.3",
+  "author": "rule34video-plugin",
+  "entryClass": "io.github.rule34video.Rule34VideoPlugin",
+  "description": "Browse, search and play rule34video.com videos: newest, most viewed and top rated lists, categories and artists, uploader pages, comments and related videos. Adult content (18+).",
+  "icon": "icon.png",
+  "theme": {
+    "light": "#B3123F",
+    "dark": "#7A0C2B"
+  }
+}
