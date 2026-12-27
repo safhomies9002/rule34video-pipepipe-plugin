@@ -25,14 +25,14 @@ cd E:\opencode-test\Rule34video-pipepipe-plugin\github\Rule34Video-PipePipe-Plug
 git init -b main
 git add .
 git commit -m "Initial commit: Rule34Video PipePipe plugin 1.0.0"
-git remote add origin https://github.com/<GITHUB_USER>/Rule34Video-PipePipe-Plugin.git
+git remote add origin https://github.com/safhomies9002/Rule34Video-PipePipe-Plugin.git
 git push -u origin main
 
 cd ..\Rule34Video-PipePipe-Plugins
 git init -b main
 git add .
 git commit -m "Publish Rule34Video plugin 1.0.0"
-git remote add origin https://github.com/<GITHUB_USER>/Rule34Video-PipePipe-Plugins.git
+git remote add origin https://github.com/safhomies9002/Rule34Video-PipePipe-Plugins.git
 git push -u origin main
 ```
 
@@ -41,11 +41,11 @@ git push -u origin main
 On GitHub open `Rule34Video-PipePipe-Plugins` -> **Settings -> Pages -> Build and deployment -> Source:
 GitHub Actions**. The `Publish plugin repository` workflow then serves:
 
-    https://<GITHUB_USER>.github.io/Rule34Video-PipePipe-Plugins/index.json
+    https://safhomies9002.github.io/Rule34Video-PipePipe-Plugins/index.json
 
 That URL is what users add as a plugin repository in PipePipe. Without Pages, the raw URL works too:
 
-    https://raw.githubusercontent.com/<GITHUB_USER>/Rule34Video-PipePipe-Plugins/main/index.json
+    https://raw.githubusercontent.com/safhomies9002/Rule34Video-PipePipe-Plugins/main/index.json
 
 ## Updating after a new build
 
