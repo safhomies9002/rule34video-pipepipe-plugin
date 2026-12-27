@@ -41,11 +41,11 @@ git push -u origin main
 On GitHub open `Rule34Video-PipePipe-Plugins` -> **Settings -> Pages -> Build and deployment -> Source:
 GitHub Actions**. The `Publish plugin repository` workflow then serves:
 
-    https://safhomies9002.github.io/Rule34Video-PipePipe-Plugins/index.json
+    https://safhomies9002.github.io/rule34Video-PipePipe-Plugins/index.json
 
 That URL is what users add as a plugin repository in PipePipe. Without Pages, the raw URL works too:
 
-    https://raw.githubusercontent.com/safhomies9002/Rule34Video-PipePipe-Plugins/index.json
+    https://raw.githubusercontent.com/safhomies9002/rule34Video-PipePipe-Plugins/index.json
 
 ## Updating after a new build
 
