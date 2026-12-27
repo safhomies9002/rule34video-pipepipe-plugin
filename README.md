@@ -45,7 +45,7 @@ GitHub Actions**. The `Publish plugin repository` workflow then serves:
 
 That URL is what users add as a plugin repository in PipePipe. Without Pages, the raw URL works too:
 
-    https://raw.githubusercontent.com/safhomies9002/Rule34Video-PipePipe-Plugins/main/index.json
+    https://raw.githubusercontent.com/safhomies9002/Rule34Video-PipePipe-Plugins/index.json
 
 ## Updating after a new build
 
