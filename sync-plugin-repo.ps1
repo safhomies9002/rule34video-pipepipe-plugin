@@ -1,13 +1,24 @@
-# Copies the signed plugin repository from the development build into the GitHub-ready folder.
+# Copies the signed plugin repository from the build into Rule34Video-PipePipe-Plugins/.
+# Works both in this GitHub repository (project root = script folder) and in the development
+# checkout (script folder = <project>\github, output = <project>\github\rule34video-pipepipe-plugin\Rule34Video-PipePipe-Plugins).
 # Usage:
 #   .\sync-plugin-repo.ps1              # runs `gradlew publishRepo`, then copies
 #   .\sync-plugin-repo.ps1 -NoBuild     # copies what is already in build\repo
 param(
     [switch]$NoBuild,
-    [string]$Target = (Join-Path $PSScriptRoot 'Rule34Video-PipePipe-Plugins')
+    [string]$Target
 )
 $ErrorActionPreference = 'Stop'
-$project = Split-Path $PSScriptRoot -Parent
+
+if (Test-Path (Join-Path $PSScriptRoot 'build.gradle')) {
+    # Script sits in the project root (GitHub repository layout).
+    $project = $PSScriptRoot
+    if (-not $Target) { $Target = Join-Path $project 'Rule34Video-PipePipe-Plugins' }
+} else {
+    # Script sits in <project>\github next to the staging repository folder.
+    $project = Split-Path $PSScriptRoot -Parent
+    if (-not $Target) { $Target = Join-Path $PSScriptRoot 'rule34video-pipepipe-plugin\Rule34Video-PipePipe-Plugins' }
+}
 $buildRepo = Join-Path $project 'build\repo'
 
 if (-not $NoBuild) {
